@@ -1,0 +1,214 @@
+body{
+    background: #D8CFC2;
+
+    display:grid;
+    grid-template-rows: auto 1fr;
+
+    font-family: 'Poppins', sans-serif;
+}
+/* -----------NAV BAR ------------------*/
+.nav{
+    display:grid;
+    grid-template-columns: auto 1fr;
+    height: 70px;
+    padding: 5px;
+
+    background: #0B0B0B;
+
+}
+.logo{
+    display: flex;
+    margin-left:10px;
+}
+img{
+    width:200px;
+    height:auto;    
+}
+.nav-option{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-option a{
+    border-radius: 5px;
+    color: #B89ACD;  
+
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+
+    margin-right: 20px;
+    margin-left:20px;
+    padding:4px;
+    text-decoration: none;
+
+    transition: all 100ms ease-in-out;
+}
+.nav-option a:hover{
+    background: #C8A951;
+    color:black;
+    transform: scale(1.1);
+}
+.nav-option a:active{
+    transform: scale(0.9);
+}
+/* -----------MAIN SHIT-----------------*/
+.main{
+    display:flex;
+    justify-content: center;
+    overflow: hidden;
+}
+.background_image{
+    position: fixed; /* 🔥 key */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    
+    background-image: url("/inventory_system/view/img_css/wp14227558-trapnest-wallpapers.jpg");
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-size: cover;      /* Scales the image to cover the entire container */
+    background-attachment: fixed; /* Keeps the background fixed when scrolling */
+    background-color: #cccccc;   /* Fallback color */
+
+    z-index: -1;
+}
+.container{
+    background: rgba(245, 241, 232, 0.9);
+    border: 1px solid #C9AFAF;
+    border-radius: 5px;
+
+    height:fit-content;
+    margin-top: 100px;
+    padding:20px 50px;
+    width: fit-content;
+
+    font-family: 'Poppins', sans-serif;
+}
+.btn_wrap{
+    display:flex;
+    justify-content: center;
+}
+/* -----------ADD RECORD----------------*/
+
+.header{
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+input[type="text"], 
+input[type="number"]{
+    padding: 8px 10px;
+    margin-top: 5px;
+
+    background: #EDEDED;
+    border: 1px solid #C9AFAF;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-family: 'Poppins', 'sans-serif';
+}
+input[type="submit"]{
+    display:block;
+    margin-top: 10px auto;
+    padding: 8px 10px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #9B6FB3;
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+
+    transition: all 100ms ease-in-out;
+}
+input[type="submit"]:hover{
+    background:#C8A951;
+    color: black;
+}
+input[type="submit"]:active{
+    transform: scale(0.9);
+}
+.fade_mess {
+  position: fixed;
+  top: 110px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  background: rgba(245, 241, 232, 0.9);
+  color: black;
+  padding: 10px 20px;
+  border-radius: 6px;
+
+  opacity: 0;
+  animation: fadeInOut 3s ease-in-out;
+
+  z-index: 9999;
+}
+
+@keyframes fadeInOut {
+  0%   { opacity: 0; transform: translate(-50%, -20px); }
+  20%  { opacity: 1; transform: translate(-50%, 0); }
+  80%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -20px); }
+}
+/*----------------DISPLAY---------------------*/
+table{ 
+    border-collapse: separate;
+    border-spacing: 5px;       
+    border: 1px solid #C9AFAF;   
+    border-radius: 5px;
+
+    font-family: 'Poppins', sans-serif;
+}
+table td, table th {
+    padding:8px 5px;                 
+}
+table a{
+    color: #a468cf;
+
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    text-decoration: none;
+
+    display: inline-block;
+    border-radius: 5px;
+    padding:4px;
+
+    transition: all 100ms ease-in-out;
+}
+table a:hover{
+    background: #C8A951;
+    color:black;
+}
+table a:active{
+    transform: scale(0.9);
+}
+/*-------------------UPDATE--------------------------*/
+button{
+    display:inline-block;
+    margin-top: 10px auto;
+    padding: 8px 10px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #9B6FB3;
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+
+    transition: all 100ms ease-in-out;
+}
+button:hover{
+    background:#C8A951;
+    color: black;
+}
+button:active{
+    transform: scale(0.9);
+}
